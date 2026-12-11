@@ -51,7 +51,7 @@ export default function Contact() {
     {
       icon: (
         <Phone
-          className="text-blue-400 group-hover:scale-110 transition-transform"
+          className="text-indigo-400 group-hover:scale-110 transition-transform"
           size={32}
         />
       ),
@@ -59,12 +59,12 @@ export default function Contact() {
       value: '+8801308845480',
       link: 'tel:+8801308845480',
       label: 'Call me',
-      hoverColor: 'hover:border-blue-400',
+      hoverColor: 'hover:border-indigo-400',
     },
     {
       icon: (
         <Mail
-          className="text-rose-400 group-hover:scale-110 transition-transform"
+          className="text-teal-400 group-hover:scale-110 transition-transform"
           size={32}
         />
       ),
@@ -72,12 +72,12 @@ export default function Contact() {
       value: 'syeda.sima.ss@gmail.com',
       link: 'mailto:syeda.sima.ss@gmail.com',
       label: 'Write me',
-      hoverColor: 'hover:border-rose-400',
+      hoverColor: 'hover:border-teal-400',
     },
     {
       icon: (
         <Globe
-          className="text-blue-500 group-hover:scale-110 transition-transform"
+          className="text-indigo-400 group-hover:scale-110 transition-transform"
           size={32}
         />
       ),
@@ -85,7 +85,7 @@ export default function Contact() {
       value: 'syeda-sima',
       link: 'https://www.linkedin.com/in/syeda-sima/',
       label: 'Text me',
-      hoverColor: 'hover:border-blue-500',
+      hoverColor: 'hover:border-indigo-400',
     },
     {
       icon: (
@@ -120,7 +120,7 @@ export default function Contact() {
           <h2 className="font-h2 text-4xl md:text-h2 text-on-background font-bold mb-2">
             Get in Touch
           </h2>
-          <p className="font-label-caps bg-gradient-to-r from-blue-500 to-rose-400 bg-clip-text text-transparent tracking-widest uppercase font-bold">
+          <p className="font-label-caps bg-gradient-to-r from-indigo-400 to-teal-400 bg-clip-text text-transparent tracking-widest uppercase font-bold">
             Let's Create Something Together
           </p>
         </div>
@@ -129,7 +129,7 @@ export default function Contact() {
           {/* Contact Info */}
           <div className="md:col-span-4 space-y-6">
             <h4 className="font-h3 text-[24px] text-on-background mb-8 flex items-center gap-2">
-               <span className="w-8 h-[2px] bg-blue-500"></span> Talk to me
+               <span className="w-8 h-[2px] bg-indigo-500"></span> Talk to me
             </h4>
 
             {contactMethods.map((item, index) => (
@@ -158,12 +158,12 @@ export default function Contact() {
           {/* Contact Form */}
           <div className="md:col-span-8 contact-form-container">
             <h4 className="font-h3 text-[24px] text-on-background mb-8 flex items-center gap-2">
-              <span className="w-8 h-[2px] bg-rose-500"></span> Write me your project
+              <span className="w-8 h-[2px] bg-teal-400"></span> Write me your project
             </h4>
             <div className="glass-card p-8 md:p-10 rounded-[32px] relative overflow-hidden">
               {status === 'success' ? (
                 <div className="flex flex-col items-center justify-center py-12 text-center space-y-4 animate-in fade-in zoom-in duration-500">
-                  <div className="w-20 h-20 bg-gradient-to-br from-blue-500 to-rose-500 rounded-full flex items-center justify-center text-white">
+                  <div className="w-20 h-20 bg-gradient-to-br from-indigo-500 to-teal-400 rounded-full flex items-center justify-center text-white">
                     <CheckCircle2 size={48} />
                   </div>
                   <h3 className="text-2xl font-h2 text-on-background">
@@ -175,7 +175,7 @@ export default function Contact() {
                   </p>
                   <button
                     onClick={() => setStatus('idle')}
-                    className="text-blue-400 hover:underline font-label-caps text-sm pt-4"
+                    className="text-indigo-400 hover:underline font-label-caps text-sm pt-4"
                   >
                     Send another message
                   </button>
@@ -218,7 +218,7 @@ export default function Contact() {
                 >
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div className="space-y-2">
-                      <label className="font-label-caps text-blue-400 text-[10px] font-bold tracking-widest">
+                      <label className="font-label-caps text-indigo-400 text-[10px] font-bold tracking-widest">
                         NAME
                       </label>
                       <input
@@ -226,11 +226,11 @@ export default function Contact() {
                         name="name"
                         required
                         placeholder="Insert your name"
-                        className="w-full bg-surface-container border border-outline-variant rounded-xl px-4 py-3 text-on-background focus:border-blue-500 focus:ring-0 outline-none transition-colors"
+                        className="w-full bg-surface-container border border-outline-variant rounded-xl px-4 py-3 text-on-background focus:border-indigo-500 focus:ring-0 outline-none transition-colors"
                       />
                     </div>
                     <div className="space-y-2">
-                      <label className="font-label-caps text-rose-400 text-[10px] font-bold tracking-widest">
+                      <label className="font-label-caps text-teal-400 text-[10px] font-bold tracking-widest">
                         ADDRESS
                       </label>
                       <input
@@ -238,14 +238,14 @@ export default function Contact() {
                         name="address"
                         required
                         placeholder="Insert your address"
-                        className="w-full bg-surface-container border border-outline-variant rounded-xl px-4 py-3 text-on-background focus:border-rose-500 focus:ring-0 outline-none transition-colors"
+                        className="w-full bg-surface-container border border-outline-variant rounded-xl px-4 py-3 text-on-background focus:border-teal-400 focus:ring-0 outline-none transition-colors"
                       />
                     </div>
                   </div>
 
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div className="space-y-2">
-                      <label className="font-label-caps text-blue-400 text-[10px] font-bold tracking-widest">
+                      <label className="font-label-caps text-indigo-400 text-[10px] font-bold tracking-widest">
                         PHONE
                       </label>
                       <input
@@ -253,11 +253,11 @@ export default function Contact() {
                         name="phone"
                         required
                         placeholder="Insert your phone number"
-                        className="w-full bg-surface-container border border-outline-variant rounded-xl px-4 py-3 text-on-background focus:border-blue-500 focus:ring-0 outline-none transition-colors"
+                        className="w-full bg-surface-container border border-outline-variant rounded-xl px-4 py-3 text-on-background focus:border-indigo-500 focus:ring-0 outline-none transition-colors"
                       />
                     </div>
                     <div className="space-y-2">
-                      <label className="font-label-caps text-rose-400 text-[10px] font-bold tracking-widest">
+                      <label className="font-label-caps text-teal-400 text-[10px] font-bold tracking-widest">
                         MAIL
                       </label>
                       <input
@@ -265,13 +265,13 @@ export default function Contact() {
                         name="email"
                         required
                         placeholder="Insert your email"
-                        className="w-full bg-surface-container border border-outline-variant rounded-xl px-4 py-3 text-on-background focus:border-rose-500 focus:ring-0 outline-none transition-colors"
+                        className="w-full bg-surface-container border border-outline-variant rounded-xl px-4 py-3 text-on-background focus:border-teal-400 focus:ring-0 outline-none transition-colors"
                       />
                     </div>
                   </div>
 
                   <div className="space-y-2">
-                    <label className="font-label-caps text-blue-400 text-[10px] font-bold tracking-widest">
+                    <label className="font-label-caps text-indigo-400 text-[10px] font-bold tracking-widest">
                       MESSAGE
                     </label>
                     <textarea
@@ -279,7 +279,7 @@ export default function Contact() {
                       required
                       rows={4}
                       placeholder="Write your message about the project"
-                      className="w-full bg-surface-container border border-outline-variant rounded-xl px-4 py-3 text-on-background focus:border-blue-500 focus:ring-0 outline-none transition-colors"
+                      className="w-full bg-surface-container border border-outline-variant rounded-xl px-4 py-3 text-on-background focus:border-indigo-500 focus:ring-0 outline-none transition-colors"
                     ></textarea>
                   </div>
 
@@ -293,7 +293,7 @@ export default function Contact() {
                   <button
                     type="submit"
                     disabled={status === 'loading'}
-                    className="w-full md:w-auto px-12 py-4 rounded-xl font-h3 text-[18px] text-white flex items-center justify-center gap-3 transition-all active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed bg-gradient-to-r from-blue-600 to-rose-500 shadow-lg shadow-blue-500/20"
+                    className="w-full md:w-auto px-12 py-4 rounded-xl font-h3 text-[18px] text-white flex items-center justify-center gap-3 transition-all active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed bg-gradient-to-r from-indigo-600 to-teal-500 shadow-lg shadow-indigo-500/20"
                   >
                     {status === 'loading' ? 'Sending...' : 'Send'}
                     {status === 'loading' ? (

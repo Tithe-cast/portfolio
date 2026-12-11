@@ -74,8 +74,8 @@ const Hero = () => {
         style={{ y: bgY }}
         className="absolute inset-0 pointer-events-none -z-10"
       >
-        <div className="absolute -top-[5%] -left-[5%] w-[300px] h-[300px] md:w-[500px] md:h-[500px] bg-blue-600/10 rounded-full blur-[80px] md:blur-[120px]"></div>
-        <div className="absolute top-[15%] -right-[5%] w-[250px] h-[250px] md:w-[400px] md:h-[400px] bg-rose-500/10 rounded-full blur-[80px] md:blur-[120px]"></div>
+        <div className="absolute -top-[5%] -left-[5%] w-[300px] h-[300px] md:w-[500px] md:h-[500px] bg-indigo-600/15 rounded-full blur-[80px] md:blur-[120px]"></div>
+        <div className="absolute top-[15%] -right-[5%] w-[250px] h-[250px] md:w-[400px] md:h-[400px] bg-teal-400/10 rounded-full blur-[80px] md:blur-[120px]"></div>
       </motion.div>
 
       {/* Left Content - Text (Desktop: Left, Mobile: Bottom/Order-2) */}
@@ -88,9 +88,9 @@ const Hero = () => {
         }}
         className="space-y-5 max-w-2xl flex flex-col items-center lg:items-start text-center lg:text-left order-2 lg:order-1"
       >
-        <div className="hero-badge inline-flex items-center gap-3 px-5 py-2 rounded-full bg-blue-500/5 border border-blue-500/20 backdrop-blur-md">
-          <span className="w-2 h-2 rounded-full bg-blue-500 animate-pulse"></span>
-          <span className="text-[10px] font-black text-blue-400 uppercase tracking-[0.3em]">
+        <div className="hero-badge inline-flex items-center gap-3 px-5 py-2 rounded-full bg-indigo-500/10 border border-indigo-500/25 backdrop-blur-md">
+          <span className="w-2 h-2 rounded-full bg-teal-400 animate-pulse"></span>
+          <span className="text-[10px] font-black text-teal-400 uppercase tracking-[0.3em]">
             Available for new projects
           </span>
         </div>
@@ -107,7 +107,7 @@ const Hero = () => {
                 transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
                 className={`text-[2.5rem] xs:text-[2.8rem] sm:text-[4rem] md:text-[5.5rem] leading-[1.1] tracking-tighter ${
                   sequenceIndex === 2
-                    ? 'text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-rose-400 font-black'
+                    ? 'text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-teal-400 font-black'
                     : 'text-on-background font-bold'
                 }`}
               >
@@ -133,16 +133,16 @@ const Hero = () => {
                       y: 0,
                       opacity: 1,
                       x: isGlitching ? [0, -3, 3, 0] : 0,
-                      color: isGlitching ? '#f43f5e' : '#3b82f6',
+                      color: isGlitching ? '#2dd4bf' : '#6366f1',
                     }}
                     exit={{ y: -35, opacity: 0 }}
                     transition={{ duration: 0.5, ease: 'circOut' }}
-                    className="absolute left-0 right-0 lg:right-auto top-1/2 -translate-y-1/2 text-blue-500 font-black whitespace-nowrap"
+                    className="absolute left-0 right-0 lg:right-auto top-1/2 -translate-y-1/2 text-indigo-400 font-black whitespace-nowrap"
                   >
                     {roles[roleIndex]}
                   </motion.span>
                 </AnimatePresence>
-                <motion.div className="absolute bottom-1 left-0 h-[2px] md:h-[3px] w-full bg-gradient-to-r from-blue-600 to-rose-500 rounded-full" />
+                <motion.div className="absolute bottom-1 left-0 h-[2px] md:h-[3px] w-full bg-gradient-to-r from-indigo-600 to-teal-400 rounded-full" />
               </div>
             </div>
           </div>
@@ -162,7 +162,7 @@ const Hero = () => {
                   .getElementById('projects')
                   ?.scrollIntoView({ behavior: 'smooth' })
               }
-              className="w-full sm:w-auto bg-gradient-to-r from-blue-600 to-rose-500 text-white px-8 md:px-10 py-3.5 md:py-4 rounded-2xl font-bold shadow-xl shadow-blue-500/20 hover:scale-[1.03] active:scale-95 transition-all duration-300 text-base md:text-lg"
+              className="w-full sm:w-auto bg-gradient-to-r from-indigo-600 to-teal-500 text-white px-8 md:px-10 py-3.5 md:py-4 rounded-2xl font-bold shadow-xl shadow-indigo-500/25 hover:scale-[1.03] active:scale-95 transition-all duration-300 text-base md:text-lg"
             >
               View Projects
             </button>
@@ -197,13 +197,13 @@ const Hero = () => {
           <motion.div
             animate={{ rotate: 360 }}
             transition={{ duration: 15, repeat: Infinity, ease: 'linear' }}
-            className="absolute inset-0 border-[2px] border-dashed border-blue-500/20 rounded-full scale-[1.05] sm:scale-110"
+            className="absolute inset-0 border-[2px] border-dashed border-indigo-500/25 rounded-full scale-[1.05] sm:scale-110"
           />
 
           <motion.div
             animate={{ scale: [1, 1.05, 1], opacity: [0.3, 0.6, 0.3] }}
             transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut' }}
-            className="absolute inset-0 border border-rose-500/10 rounded-full"
+            className="absolute inset-0 border border-teal-400/20 rounded-full"
           />
 
           {/* Image Container */}
@@ -219,7 +219,7 @@ const Hero = () => {
             </div>
           </div>
           <div className="mt-4 text-center">
-            <p className="text-[10px] font-black bg-gradient-to-r from-blue-500 to-rose-400 bg-clip-text text-transparent uppercase tracking-[0.4em] opacity-80">
+            <p className="text-[10px] font-black bg-gradient-to-r from-indigo-400 to-teal-400 bg-clip-text text-transparent uppercase tracking-[0.4em] opacity-80">
               syedasima-dev
             </p>
           </div>
@@ -229,7 +229,7 @@ const Hero = () => {
             whileHover={{ scale: 1.1 }}
             className="absolute -left-2 xs:-left-5 lg:-left-10 top-1/4 glass-card p-3 sm:p-4 rounded-xl md:rounded-2xl border border-white/10 backdrop-blur-3xl shadow-2xl z-20"
           >
-            <span className="text-xl sm:text-2xl font-black text-blue-400">
+            <span className="text-xl sm:text-2xl font-black text-indigo-400">
               1+
             </span>
             <p className="text-[7px] sm:text-[8px] font-bold text-on-surface-variant uppercase tracking-widest mt-1">
@@ -241,7 +241,7 @@ const Hero = () => {
             whileHover={{ scale: 1.1 }}
             className="absolute -right-2 xs:-right-5 lg:-right-10 bottom-1/4 glass-card p-3 sm:p-4 rounded-xl md:rounded-2xl border border-white/10 backdrop-blur-3xl shadow-2xl z-20"
           >
-            <span className="text-xl sm:text-2xl font-black text-rose-500">
+            <span className="text-xl sm:text-2xl font-black text-teal-400">
               10+
             </span>
             <p className="text-[7px] sm:text-[8px] font-bold text-on-surface-variant uppercase tracking-widest mt-1">
@@ -251,7 +251,7 @@ const Hero = () => {
         </div>
 
         <div className="mt-4 text-center hidden xs:block">
-          <p className="text-[9px] sm:text-[10px] font-black bg-gradient-to-r from-blue-500 to-rose-400 bg-clip-text text-transparent uppercase tracking-[0.3em] sm:tracking-[0.4em] opacity-80">
+          <p className="text-[9px] sm:text-[10px] font-black bg-gradient-to-r from-indigo-400 to-teal-400 bg-clip-text text-transparent uppercase tracking-[0.3em] sm:tracking-[0.4em] opacity-80">
             syedasima-dev
           </p>
         </div>

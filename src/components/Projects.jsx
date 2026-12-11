@@ -17,7 +17,7 @@ const Projects = () => {
   const [currentPage, setCurrentPage] = useState(1);
   const projectsPerPage = 4;
 
-  const brandGradient = 'from-[#2563eb] via-[#a855f7] to-[#f43f5e]';
+  const brandGradient = 'from-[#4f46e5] via-[#6366f1] to-[#14b8a6]';
   const categories = ['All', 'Next.js', 'React', 'Full-Stack'];
 
   const filteredProjects =
@@ -86,9 +86,9 @@ const Projects = () => {
     >
       {/* ── Background Effects ── */}
       <div className="absolute top-0 left-0 w-full h-full -z-10">
-        <div className="absolute top-1/4 -right-20 w-80 h-80 bg-blue-600/5 blur-[120px]" />
-        <div className="absolute bottom-1/4 -left-20 w-80 h-80 bg-rose-500/5 blur-[120px]" />
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-purple-500/3 blur-[150px]" />
+        <div className="absolute top-1/4 -right-20 w-80 h-80 bg-indigo-600/10 blur-[120px]" />
+        <div className="absolute bottom-1/4 -left-20 w-80 h-80 bg-teal-400/10 blur-[120px]" />
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-indigo-500/5 blur-[150px]" />
       </div>
 
       {/* ── Section Header ── */}
@@ -98,7 +98,7 @@ const Projects = () => {
         >
           Portfolio
         </span>
-        <h2 className="text-4xl md:text-5xl font-bold mt-3 text-white tracking-tight leading-none font-heading">
+        <h2 className="text-4xl md:text-5xl font-bold mt-3 text-on-background tracking-tight leading-none font-heading">
           Featured{' '}
           <span
             className={`bg-linear-to-r ${brandGradient} bg-clip-text text-transparent`}
@@ -106,7 +106,7 @@ const Projects = () => {
             Projects
           </span>
         </h2>
-        <p className="text-white/25 text-sm mt-3 max-w-2xl mx-auto font-light tracking-wide">
+        <p className="text-on-surface-variant/60 text-sm mt-3 max-w-2xl mx-auto font-light tracking-wide">
           Each project represents a unique challenge solved with precision and
           creativity
         </p>
@@ -125,13 +125,13 @@ const Projects = () => {
               className={`relative px-5 py-2 rounded-full text-[10px] font-bold uppercase tracking-wider transition-all duration-300 cursor-pointer ${
                 isActive
                   ? 'text-white border-transparent'
-                  : 'text-white/40 border border-white/5 bg-white/5 hover:text-white/70 hover:bg-white/10'
+                  : 'text-on-surface-variant/70 border border-outline-variant/20 bg-surface-container-high/40 hover:text-on-background hover:bg-surface-container-high/80'
               }`}
             >
               {isActive && (
                 <motion.div
                   layoutId="active-pill"
-                  className={`absolute inset-0 bg-linear-to-r ${brandGradient} rounded-full -z-10 shadow-lg shadow-blue-500/25`}
+                  className={`absolute inset-0 bg-linear-to-r ${brandGradient} rounded-full -z-10 shadow-lg shadow-indigo-500/25`}
                   transition={{ type: 'spring', stiffness: 380, damping: 30 }}
                 />
               )}
@@ -173,13 +173,13 @@ const Projects = () => {
 
                     {/* ── Card ── */}
                     <div
-                      className={`flex h-full rounded-xl overflow-hidden relative bg-[#0d121f]/80 backdrop-blur-xl border border-white/5 transition-all duration-500 group-hover:border-white/10 group-hover:shadow-xl ${
+                      className={`flex h-full rounded-xl overflow-hidden relative bg-[#12112e]/90 backdrop-blur-xl border border-indigo-400/10 transition-all duration-500 group-hover:border-teal-400/25 group-hover:shadow-xl ${
                         isFeatured ? 'flex-col lg:flex-row' : 'flex-col'
                       }`}
                     >
                       {/* ── Image Container - FIXED ── */}
                       <div
-                        className={`relative w-full overflow-hidden bg-[#0a0e1a] flex-shrink-0 ${
+                        className={`relative w-full overflow-hidden bg-[#0c0b21] flex-shrink-0 ${
                           isFeatured
                             ? 'lg:w-2/5 lg:min-h-[280px] aspect-[16/10] lg:aspect-auto'
                             : 'aspect-[16/10]'
@@ -205,16 +205,16 @@ const Projects = () => {
                           />
 
                           {/* Overlay Gradient - for better visibility */}
-                          <div className="absolute inset-0 bg-gradient-to-t from-[#0d121f] via-[#0d121f]/5 to-transparent opacity-60 group-hover:opacity-40 transition-opacity duration-500" />
+                          <div className="absolute inset-0 bg-gradient-to-t from-[#12112e] via-[#12112e]/5 to-transparent opacity-60 group-hover:opacity-40 transition-opacity duration-500" />
                         </div>
 
                         {/* ── Badges ── */}
                         <div className="absolute top-3 left-3 right-3 flex justify-between items-start z-20">
-                          <span className="px-2.5 py-0.5 bg-[#090d16]/70 backdrop-blur-md rounded-full text-[8px] font-bold uppercase tracking-wider text-white/50 border border-white/5">
+                          <span className="px-2.5 py-0.5 bg-[#0a091c]/75 backdrop-blur-md rounded-full text-[8px] font-bold uppercase tracking-wider text-white/60 border border-white/10">
                             {project.categories[0]}
                           </span>
-                          <span className="flex items-center gap-1 px-2.5 py-0.5 bg-[#090d16]/70 backdrop-blur-md rounded-full text-[8px] font-bold uppercase tracking-wider text-emerald-400 border border-emerald-500/20">
-                            <span className="w-1 h-1 rounded-full bg-emerald-400 animate-pulse" />
+                          <span className="flex items-center gap-1 px-2.5 py-0.5 bg-[#0a091c]/75 backdrop-blur-md rounded-full text-[8px] font-bold uppercase tracking-wider text-teal-400 border border-teal-400/25">
+                            <span className="w-1 h-1 rounded-full bg-teal-400 animate-pulse" />
                             Live
                           </span>
                         </div>
@@ -264,16 +264,16 @@ const Projects = () => {
                               isFeatured ? 'hidden lg:block' : 'block'
                             }`}
                           >
-                            <h4 className="text-base sm:text-lg font-extrabold text-white tracking-tight transition-all duration-500 font-heading group-hover:text-transparent group-hover:bg-linear-to-r group-hover:from-[#2563eb] group-hover:to-[#f43f5e] group-hover:bg-clip-text">
+                            <h4 className="text-base sm:text-lg font-extrabold text-white tracking-tight transition-all duration-500 font-heading group-hover:text-transparent group-hover:bg-linear-to-r group-hover:from-[#6366f1] group-hover:to-[#2dd4bf] group-hover:bg-clip-text">
                               {project.title}
                             </h4>
-                            <p className="text-[#fb7185]/40 text-[8px] font-semibold uppercase tracking-widest mt-1">
+                            <p className="text-[#2dd4bf]/60 text-[8px] font-semibold uppercase tracking-widest mt-1">
                               {project.subtitle}
                             </p>
                           </div>
 
                           {/* ── Description ── */}
-                          <p className="text-white/35 text-xs leading-relaxed mb-4 group-hover:text-white/50 transition-colors duration-500 line-clamp-2">
+                          <p className="text-white/45 text-xs leading-relaxed mb-4 group-hover:text-white/60 transition-colors duration-500 line-clamp-2">
                             {project.description}
                           </p>
                         </div>
@@ -282,7 +282,7 @@ const Projects = () => {
                         <div className="flex gap-2 pt-1 flex-wrap sm:flex-nowrap">
                           <Link
                             href={`/projects/${project.id}`}
-                            className={`flex-1 flex items-center justify-center gap-1 bg-linear-to-r ${brandGradient} text-white px-3 py-2.5 rounded-lg font-bold text-[9px] uppercase tracking-wider transition-all duration-300 hover:shadow-[0_0_30px_rgba(37,99,235,0.25)] active:scale-[0.97] relative overflow-hidden group/btn`}
+                            className={`flex-1 flex items-center justify-center gap-1 bg-linear-to-r ${brandGradient} text-white px-3 py-2.5 rounded-lg font-bold text-[9px] uppercase tracking-wider transition-all duration-300 hover:shadow-[0_0_30px_rgba(79,70,229,0.3)] active:scale-[0.97] relative overflow-hidden group/btn`}
                           >
                             <span className="relative z-10 flex items-center gap-1">
                               <span className="material-symbols-outlined text-sm">
@@ -337,9 +337,9 @@ const Projects = () => {
                 disabled={currentPage === 1}
                 className={`p-2 rounded-lg transition-all duration-300 flex items-center justify-center ${
                   currentPage === 1
-                    ? 'text-white/10 cursor-not-allowed'
-                    : 'text-white/30 hover:text-white hover:bg-white/5 hover:border-white/10'
-                } border border-white/5`}
+                    ? 'text-on-surface-variant/25 cursor-not-allowed'
+                    : 'text-on-surface-variant/70 hover:text-on-background hover:bg-surface-container-high hover:border-indigo-400/30'
+                } border border-outline-variant/20`}
               >
                 <svg
                   className="w-4 h-4"
@@ -366,10 +366,10 @@ const Projects = () => {
                     disabled={page === '...'}
                     className={`min-w-[36px] h-9 px-3 rounded-lg font-medium text-xs transition-all duration-300 ${
                       page === currentPage
-                        ? `bg-linear-to-r ${brandGradient} text-white shadow-lg shadow-blue-500/25`
+                        ? `bg-linear-to-r ${brandGradient} text-white shadow-lg shadow-indigo-500/25`
                         : page === '...'
-                          ? 'text-white/20 cursor-default'
-                          : 'text-white/35 hover:text-white hover:bg-white/5 border border-white/5'
+                          ? 'text-on-surface-variant/40 cursor-default'
+                          : 'text-on-surface-variant/70 hover:text-on-background hover:bg-surface-container-high border border-outline-variant/20'
                     }`}
                   >
                     {page}
@@ -384,9 +384,9 @@ const Projects = () => {
                 disabled={currentPage === totalPages}
                 className={`p-2 rounded-lg transition-all duration-300 flex items-center justify-center ${
                   currentPage === totalPages
-                    ? 'text-white/10 cursor-not-allowed'
-                    : 'text-white/30 hover:text-white hover:bg-white/5 hover:border-white/10'
-                } border border-white/5`}
+                    ? 'text-on-surface-variant/25 cursor-not-allowed'
+                    : 'text-on-surface-variant/70 hover:text-on-background hover:bg-surface-container-high hover:border-indigo-400/30'
+                } border border-outline-variant/20`}
               >
                 <svg
                   className="w-4 h-4"
@@ -404,7 +404,7 @@ const Projects = () => {
               </button>
             </div>
 
-            <div className="text-center text-white/10 text-[10px] font-mono tracking-widest">
+            <div className="text-center text-on-surface-variant/40 text-[10px] font-mono tracking-widest">
               {filteredProjects.length > 0 ? (
                 <>
                   Showing {startIndex + 1}–

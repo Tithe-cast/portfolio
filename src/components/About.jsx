@@ -87,15 +87,15 @@ const About = () => {
       id="about"
     >
       {/* Background Cinematic Glows */}
-      <div className="absolute top-1/2 left-0 w-72 h-72 bg-blue-600/10 rounded-full blur-[120px] -z-10" />
-      <div className="absolute bottom-0 right-0 w-72 h-72 bg-rose-500/10 rounded-full blur-[120px] -z-10" />
+      <div className="absolute top-1/2 left-0 w-72 h-72 bg-indigo-600/10 rounded-full blur-[120px] -z-10" />
+      <div className="absolute bottom-0 right-0 w-72 h-72 bg-teal-400/10 rounded-full blur-[120px] -z-10" />
 
       {/* Main Grid */}
       <div className="grid lg:grid-cols-12 gap-10 lg:gap-24 items-center relative z-10">
         {/* Left Side: Content & Interactive Tabs */}
         <div className="lg:col-span-6 space-y-8 flex flex-col items-center lg:items-start text-center lg:text-left">
           <div className="about-heading space-y-4">
-            <span className="bg-gradient-to-r from-blue-400 to-rose-400 bg-clip-text text-transparent font-bold tracking-[0.4em] uppercase text-[10px]">
+            <span className="bg-gradient-to-r from-indigo-400 to-teal-400 bg-clip-text text-transparent font-bold tracking-[0.4em] uppercase text-[10px]">
               The Architect
             </span>
             <h2 className="text-4xl md:text-5xl lg:text-h2 text-on-background font-bold">
@@ -107,11 +107,11 @@ const About = () => {
             <div className="about-content-item">
               <p className="text-base sm:text-lg lg:text-xl font-medium text-on-background leading-relaxed">
                 I&apos;m{' '}
-                <span className="text-blue-400 font-bold">
+                <span className="text-indigo-400 font-bold">
                   Syeda Sima
                 </span>
                 , a Computer Science & Engineering student and dedicated{' '}
-                <span className="text-rose-400 font-bold">
+                <span className="text-teal-400 font-bold">
                   Full-Stack Web Developer
                 </span>{' '}
                 based in Dhaka, Bangladesh, passionate about building user-centric, scalable, and intelligent software.
@@ -127,7 +127,7 @@ const About = () => {
                     onClick={() => setActiveTab(key)}
                     className={`text-sm sm:text-base font-bold pb-2 relative transition-all duration-300 cursor-pointer ${
                       activeTab === key
-                        ? 'text-blue-400'
+                        ? 'text-indigo-400'
                         : 'text-on-surface-variant hover:text-on-background'
                     }`}
                   >
@@ -135,7 +135,7 @@ const About = () => {
                     {activeTab === key && (
                       <motion.div
                         layoutId="activeAboutTab"
-                        className="absolute bottom-0 left-0 right-0 h-[2px] bg-gradient-to-r from-blue-500 to-rose-500"
+                        className="absolute bottom-0 left-0 right-0 h-[2px] bg-gradient-to-r from-indigo-500 to-teal-400"
                         transition={{ type: 'spring', stiffness: 380, damping: 30 }}
                       />
                     )}
@@ -156,8 +156,8 @@ const About = () => {
                     <p className="text-on-surface-variant leading-relaxed text-sm sm:text-base">
                       {tabData[activeTab].content}
                     </p>
-                    <div className="flex items-center gap-2 text-xs font-bold text-rose-400 uppercase tracking-wider">
-                      <span className="w-1.5 h-1.5 rounded-full bg-rose-500 shrink-0" />
+                    <div className="flex items-center gap-2 text-xs font-bold text-teal-400 uppercase tracking-wider">
+                      <span className="w-1.5 h-1.5 rounded-full bg-teal-400 shrink-0" />
                       {tabData[activeTab].highlight}
                     </div>
                   </motion.div>
@@ -170,7 +170,7 @@ const About = () => {
                 href="https://drive.google.com/file/d/195YX-1SPfhf-TuFQJ4MEeXTbUGdaFCm7/view?usp=drive_link"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group relative inline-flex items-center gap-3 px-8 py-4 bg-linear-to-r from-blue-600 to-rose-500 text-white font-bold rounded-2xl overflow-hidden transition-all hover:scale-105 active:scale-95 shadow-lg shadow-blue-500/20"
+                className="group relative inline-flex items-center gap-3 px-8 py-4 bg-linear-to-r from-indigo-600 to-teal-500 text-white font-bold rounded-2xl overflow-hidden transition-all hover:scale-105 active:scale-95 shadow-lg shadow-indigo-500/20"
               >
                 {/* Hover overlay animation */}
                 <div className="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-500"></div>
@@ -192,48 +192,48 @@ const About = () => {
         <div className="lg:col-span-6 w-full h-full">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 w-full h-full">
             {/* Top Wide Card */}
-            <div className="bento-item sm:col-span-2 glass-card p-8 rounded-4xl border border-white/5 hover:border-blue-500/30 transition-all duration-500 flex items-center justify-between group overflow-hidden relative min-h-40 bg-surface-container-low/40 backdrop-blur-xl">
-              <div className="absolute inset-0 bg-linear-to-br from-blue-600/10 to-rose-500/10 opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
+            <div className="bento-item sm:col-span-2 glass-card p-8 rounded-4xl border border-white/5 hover:border-indigo-500/30 transition-all duration-500 flex items-center justify-between group overflow-hidden relative min-h-40 bg-surface-container-low/40 backdrop-blur-xl">
+              <div className="absolute inset-0 bg-linear-to-br from-indigo-600/10 to-teal-400/10 opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
               <div className="relative z-10 text-left">
-                <h4 className="text-2xl sm:text-3xl font-black text-on-background mb-2 group-hover:text-blue-400 transition-colors">
+                <h4 className="text-2xl sm:text-3xl font-black text-on-background mb-2 group-hover:text-indigo-400 transition-colors">
                   Logic & Structures
                 </h4>
                 <p className="text-on-surface-variant/70 text-sm sm:text-base">
                   Strong algorithm skills built on C/C++ and databases.
                 </p>
               </div>
-              <span className="material-symbols-outlined text-6xl sm:text-7xl text-on-surface-variant/10 group-hover:text-rose-400/30 group-hover:scale-110 group-hover:rotate-12 transition-all duration-700 relative z-10">
+              <span className="material-symbols-outlined text-6xl sm:text-7xl text-on-surface-variant/10 group-hover:text-teal-400/30 group-hover:scale-110 group-hover:rotate-12 transition-all duration-700 relative z-10">
                 extension
               </span>
             </div>
 
             {/* Bottom Cards */}
-            <div className="bento-item glass-card p-6 rounded-4xl border border-white/5 hover:border-blue-500/30 transition-all duration-500 flex flex-col justify-center items-center text-center group min-h-[180px] relative overflow-hidden bg-surface-container-low/40 backdrop-blur-xl">
-              <div className="absolute inset-0 bg-gradient-to-b from-blue-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-              <div className="w-16 h-16 rounded-2xl bg-blue-500/10 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-500 border border-blue-500/20">
-                <span className="material-symbols-outlined text-3xl text-blue-400">
+            <div className="bento-item glass-card p-6 rounded-4xl border border-white/5 hover:border-indigo-500/30 transition-all duration-500 flex flex-col justify-center items-center text-center group min-h-[180px] relative overflow-hidden bg-surface-container-low/40 backdrop-blur-xl">
+              <div className="absolute inset-0 bg-gradient-to-b from-indigo-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+              <div className="w-16 h-16 rounded-2xl bg-indigo-500/10 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-500 border border-indigo-500/20">
+                <span className="material-symbols-outlined text-3xl text-indigo-400">
                   code_blocks
                 </span>
               </div>
               <h4 className="text-xl font-bold text-on-background">
                 MERN Stack
               </h4>
-              <p className="text-[10px] text-blue-400/60 mt-2 tracking-widest uppercase font-black">
+              <p className="text-[10px] text-indigo-400/60 mt-2 tracking-widest uppercase font-black">
                 Full-Stack
               </p>
             </div>
 
-            <div className="bento-item glass-card p-6 rounded-4xl border border-white/5 hover:border-rose-500/30 transition-all duration-500 flex flex-col justify-center items-center text-center group min-h-[180px] relative overflow-hidden bg-surface-container-low/40 backdrop-blur-xl">
-              <div className="absolute inset-0 bg-gradient-to-b from-rose-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-              <div className="w-16 h-16 rounded-2xl bg-rose-500/10 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-500 border border-rose-500/20">
-                <span className="material-symbols-outlined text-3xl text-rose-400">
+            <div className="bento-item glass-card p-6 rounded-4xl border border-white/5 hover:border-teal-400/30 transition-all duration-500 flex flex-col justify-center items-center text-center group min-h-[180px] relative overflow-hidden bg-surface-container-low/40 backdrop-blur-xl">
+              <div className="absolute inset-0 bg-gradient-to-b from-teal-400/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+              <div className="w-16 h-16 rounded-2xl bg-teal-400/10 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-500 border border-teal-400/20">
+                <span className="material-symbols-outlined text-3xl text-teal-400">
                   rocket_launch
                 </span>
               </div>
               <h4 className="text-xl font-bold text-on-background">
                 Intelligent UI
               </h4>
-              <p className="text-[10px] text-rose-400/60 mt-2 tracking-widest uppercase font-black">
+              <p className="text-[10px] text-teal-400/60 mt-2 tracking-widest uppercase font-black">
                 AI & UX
               </p>
             </div>

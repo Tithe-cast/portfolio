@@ -29,7 +29,7 @@ const ProjectDetails = ({ params }) => {
     );
   }
 
-  const brandGradient = 'from-[#2563eb] via-[#a855f7] to-[#f43f5e]';
+  const brandGradient = 'from-[#4f46e5] via-[#6366f1] to-[#14b8a6]';
 
   return (
     <main className="min-h-screen bg-background">
@@ -111,7 +111,7 @@ const ProjectDetails = ({ params }) => {
                     key={idx}
                     className="p-5 bg-surface-container-highest/20 border border-outline-variant/10 rounded-2xl space-y-2 relative overflow-hidden"
                   >
-                    <div className="absolute top-0 left-0 w-1 h-full bg-linear-to-b from-blue-500 to-rose-500" />
+                    <div className="absolute top-0 left-0 w-1 h-full bg-linear-to-b from-indigo-500 to-teal-400" />
                     <p className="text-sm font-bold text-on-background">Challenge {idx + 1}</p>
                     <p className="text-sm text-on-surface-variant leading-relaxed">
                       {challenge}
@@ -132,7 +132,7 @@ const ProjectDetails = ({ params }) => {
                 <Link
                   href={project.liveLink}
                   target="_blank"
-                  className={`w-full flex items-center justify-center gap-2 bg-linear-to-r ${brandGradient} text-white px-5 py-3.5 rounded-xl font-bold text-[10px] uppercase tracking-wider transition-all duration-300 hover:shadow-[0_0_30px_rgba(37,99,235,0.25)] active:scale-[0.97] relative overflow-hidden group/btn`}
+                  className={`w-full flex items-center justify-center gap-2 bg-linear-to-r ${brandGradient} text-white px-5 py-3.5 rounded-xl font-bold text-[10px] uppercase tracking-wider transition-all duration-300 hover:shadow-[0_0_30px_rgba(79,70,229,0.3)] active:scale-[0.97] relative overflow-hidden group/btn`}
                 >
                   <span className="relative z-10 flex items-center gap-1.5">
                     <span className="material-symbols-outlined text-sm transition-transform duration-300 group-hover/btn:rotate-[-45deg]">

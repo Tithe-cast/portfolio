@@ -10,13 +10,13 @@
   --color-surface-container-high: var(--surface-container-high);
   --color-surface-container-lowest: var(--surface-container-lowest);
   
-  /* Constant Colors - Matching portfolio.webp */
-  --color-primary: #3b82f6;
-  --color-secondary: #fb7185;
-  --color-primary-container: #3b82f6;
-  --color-secondary-container: #fb7185;
-  --color-outline: #919094;
-  --color-outline-variant: #46464a;
+  /* Constant Colors - Deep Indigo & Turquoise */
+  --color-primary: #4f46e5;
+  --color-secondary: #2dd4bf;
+  --color-primary-container: #4f46e5;
+  --color-secondary-container: #2dd4bf;
+  --color-outline: #94a3b8;
+  --color-outline-variant: #3b396b;
   
   /* Fonts */
   --font-heading: "Plus Jakarta Sans", sans-serif;
@@ -45,29 +45,29 @@
 /* 🌙 LIGHT MODE */
 :root {
   --background: #f8fafc;
-  --on-background: #0f172a;
-  --on-surface: #1e293b;
-  --on-surface-variant: #64748b;
-  --surface-container-highest: #f1f5f9;
-  --surface-container-high: #e2e8f0;
+  --on-background: #171638;
+  --on-surface: #1e1b4b;
+  --on-surface-variant: #475569;
+  --surface-container-highest: #eef2ff;
+  --surface-container-high: #e0e7ff;
   --surface-container-lowest: #ffffff;
   
-  --glass-bg: rgba(255, 255, 255, 0.75);
-  --glass-border: rgba(0, 0, 0, 0.08);
+  --glass-bg: rgba(248, 250, 252, 0.8);
+  --glass-border: rgba(79, 70, 229, 0.12);
 }
 
-/* 🌑 DARK MODE - Exactly like portfolio.webp */
+/* 🌑 DARK MODE - Deep Indigo & Turquoise */
 .dark {
-  --background: #0b0e14; 
-  --on-background: #f1f5f9;
+  --background: #0b0a1d; 
+  --on-background: #f8fafc;
   --on-surface: #e2e8f0;
   --on-surface-variant: #94a3b8;
-  --surface-container-highest: #1a1f29;
-  --surface-container-high: #11151c;
-  --surface-container-lowest: #07090d;
+  --surface-container-highest: #1e1c4a;
+  --surface-container-high: #171638;
+  --surface-container-lowest: #070614;
   
-  --glass-bg: rgba(11, 14, 20, 0.8);
-  --glass-border: rgba(255, 255, 255, 0.05);
+  --glass-bg: rgba(17, 16, 44, 0.82);
+  --glass-border: rgba(129, 140, 248, 0.12);
 }
 
 /* ────────────────────────────────────────────── */
@@ -150,7 +150,7 @@
   }
 
   .glow-primary {
-    @apply shadow-[0_0_40px_rgba(59,130,246,0.15)];
+    @apply shadow-[0_0_40px_rgba(79,70,229,0.2)];
   }
 
   .glow-hover {
@@ -158,7 +158,7 @@
   }
   
   .glow-hover:hover {
-    @apply shadow-[0_0_50px_rgba(59,130,246,0.25)] border-primary/30;
+    @apply shadow-[0_0_50px_rgba(45,212,191,0.25)] border-primary/30;
   }
 
   .contact-input {
@@ -185,7 +185,7 @@
   .ai-gradient-border {
     padding: 1px;
     border-radius: 32px;
-    background: linear-gradient(135deg, rgba(59,130,246,0.2), rgba(251,113,133,0.2));
+    background: linear-gradient(135deg, rgba(79,70,229,0.25), rgba(45,212,191,0.25));
     backdrop-filter: blur(20px);
   }
 
@@ -264,15 +264,15 @@
   }
 
   .gradient-border-btn {
-    @apply relative bg-[#1e293b]/50 transition-all duration-300 overflow-hidden;
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    @apply relative bg-[#171638]/60 transition-all duration-300 overflow-hidden;
+    border: 1px solid rgba(129, 140, 248, 0.15);
     backdrop-filter: blur(10px);
   }
 
   .gradient-border-btn:hover {
-    background: rgba(59, 130, 246, 0.15);
-    border-color: rgba(59, 130, 246, 0.5);
-    box-shadow: 0 0 20px rgba(59, 130, 246, 0.2);
+    background: rgba(79, 70, 229, 0.18);
+    border-color: rgba(45, 212, 191, 0.5);
+    box-shadow: 0 0 20px rgba(45, 212, 191, 0.2);
   }
 }
 

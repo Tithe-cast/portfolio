@@ -79,15 +79,15 @@ const Navbar = () => {
       <div
         className={`flex justify-between items-center w-full max-w-300 h-16 px-4 md:px-6 pointer-events-auto transition-all duration-500 rounded-2xl md:rounded-3xl relative overflow-hidden ${
           scrolled
-            ? 'shadow-2xl shadow-blue-500/5 bg-background/80 backdrop-blur-xl'
+            ? 'shadow-2xl shadow-indigo-500/10 bg-background/80 backdrop-blur-xl'
             : 'bg-transparent'
         }`}
         style={{
           border: scrolled ? '1px solid transparent' : '1px solid transparent',
           backgroundImage: scrolled 
             ? (theme === 'light'
-              ? 'linear-gradient(to right, rgba(255,255,255,0.8), rgba(255,255,255,0.8)), linear-gradient(to right, #3b82f6, #f43f5e)'
-              : 'linear-gradient(to right, rgba(20,20,20,0.8), rgba(20,20,20,0.8)), linear-gradient(to right, #3b82f6, #f43f5e)')
+              ? 'linear-gradient(to right, rgba(248,250,252,0.85), rgba(248,250,252,0.85)), linear-gradient(to right, #4f46e5, #2dd4bf)'
+              : 'linear-gradient(to right, rgba(17,16,44,0.85), rgba(17,16,44,0.85)), linear-gradient(to right, #4f46e5, #2dd4bf)')
             : 'none',
           backgroundOrigin: 'border-box',
           backgroundClip: 'padding-box, border-box',
@@ -101,7 +101,7 @@ const Navbar = () => {
             className="flex items-center gap-1 group z-110"
           >
             <span className="text-xl md:text-2xl font-black tracking-tighter text-on-background">Syeda</span>
-            <span className="text-xl md:text-2xl font-black tracking-tighter bg-linear-to-r from-blue-500 to-rose-400 bg-clip-text text-transparent">Sima</span>
+            <span className="text-xl md:text-2xl font-black tracking-tighter bg-linear-to-r from-indigo-400 to-teal-400 bg-clip-text text-transparent">Sima</span>
           </Link>
         </Magnetic>
 
@@ -114,11 +114,11 @@ const Navbar = () => {
                 onClick={(e) => handleLinkClick(e, link.href, link.id)}
                 className="relative group py-2 text-on-surface-variant hover:text-on-background transition-colors"
               >
-                <span className={activeSection === link.id ? 'bg-linear-to-r from-blue-500 to-rose-400 bg-clip-text text-transparent' : ''}>
+                <span className={activeSection === link.id ? 'bg-linear-to-r from-indigo-400 to-teal-400 bg-clip-text text-transparent' : ''}>
                   {link.name}
                 </span>
                 <motion.div
-                  className="absolute -bottom-1 left-0 h-0.5 bg-linear-to-r from-blue-500 to-rose-400 w-full origin-left"
+                  className="absolute -bottom-1 left-0 h-0.5 bg-linear-to-r from-indigo-500 to-teal-400 w-full origin-left"
                   initial={{ scaleX: 0 }}
                   animate={{ scaleX: activeSection === link.id ? 1 : 0 }}
                   transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
@@ -140,14 +140,14 @@ const Navbar = () => {
                 animate={{ x: theme === 'dark' ? 0 : 24 }}
                 transition={{ type: 'spring', stiffness: 500, damping: 30 }}
               >
-                {theme === 'dark' ? <Moon size={10} className="text-blue-400 fill-blue-400" /> : <Sun size={10} className="text-amber-500 fill-amber-500" />}
+                {theme === 'dark' ? <Moon size={10} className="text-indigo-400 fill-indigo-400" /> : <Sun size={10} className="text-amber-500 fill-amber-500" />}
               </motion.div>
             </button>
           )}
 
           <Link
             href="#contact"
-            className="hidden sm:inline-flex items-center justify-center px-5 py-2 rounded-xl font-bold text-[10px] md:text-xs text-white bg-linear-to-r from-blue-600 to-rose-500 shadow-lg"
+            className="hidden sm:inline-flex items-center justify-center px-5 py-2 rounded-xl font-bold text-[10px] md:text-xs text-white bg-linear-to-r from-indigo-600 to-teal-500 shadow-lg shadow-indigo-500/20"
           >
             Hire Me
           </Link>
@@ -157,7 +157,7 @@ const Navbar = () => {
             className="md:hidden text-on-background p-2 relative z-120"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
           >
-            {isMenuOpen ? <X size={24} className="text-rose-500" /> : <Menu size={24} />}
+            {isMenuOpen ? <X size={24} className="text-teal-400" /> : <Menu size={24} />}
           </button>
         </div>
       </div>
@@ -184,7 +184,7 @@ const Navbar = () => {
                     onClick={(e) => handleLinkClick(e, link.href, link.id)}
                     className={`text-2xl font-black tracking-tight ${
                       activeSection === link.id 
-                        ? 'bg-linear-to-r from-blue-500 to-rose-400 bg-clip-text text-transparent' 
+                        ? 'bg-linear-to-r from-indigo-400 to-teal-400 bg-clip-text text-transparent' 
                         : 'text-on-surface-variant/70'
                     }`}
                   >
@@ -196,7 +196,7 @@ const Navbar = () => {
               <Link
                 href="#contact"
                 onClick={() => setIsMenuOpen(false)}
-                className="w-full text-center py-4 rounded-xl font-black text-white bg-linear-to-r from-blue-600 to-rose-500 shadow-xl"
+                className="w-full text-center py-4 rounded-xl font-black text-white bg-linear-to-r from-indigo-600 to-teal-500 shadow-xl"
               >
                 Hire Me
               </Link>

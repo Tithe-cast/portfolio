@@ -83,7 +83,7 @@ export const metadata = {
   // Note: For themeColor array/object format changes in newer Next.js versions, 
   // keeping it explicitly structured or handled gracefully.
   themeColor: [
-    { media: '(prefers-color-scheme: dark)', color: '#0b0e14' },
+    { media: '(prefers-color-scheme: dark)', color: '#0b0a1d' },
     { media: '(prefers-color-scheme: light)', color: '#f8fafc' }
   ],
 
@@ -99,7 +99,7 @@ export const metadata = {
       {
         rel: 'mask-icon',
         url: '/favicon.png',
-        color: '#3b82f6',
+        color: '#4f46e5',
       },
     ],
   },

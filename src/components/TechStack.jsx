@@ -419,8 +419,8 @@ const techs = [
 const tabs = ['All', 'Frontend', 'Backend', 'Tools', 'Design', 'UI Library'];
 
 const catBadgeStyle = {
-  Frontend: 'bg-blue-500/10 text-blue-400/70 border border-blue-500/20',
-  Backend: 'bg-rose-500/10 text-rose-400/70 border border-rose-500/20',
+  Frontend: 'bg-indigo-500/10 text-indigo-400/80 border border-indigo-500/20',
+  Backend: 'bg-teal-400/10 text-teal-400/80 border border-teal-400/20',
   Tools: 'bg-purple-500/10 text-purple-400/70 border border-purple-500/20',
   Design: 'bg-emerald-500/10 text-emerald-400/70 border border-emerald-500/20',
   'UI Library': 'bg-amber-500/10 text-amber-400/70 border border-amber-500/20',
@@ -440,8 +440,8 @@ const TechStack = () => {
       id="skills"
     >
       {/* Background glows */}
-      <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-blue-600/5 rounded-full blur-[120px] pointer-events-none -z-10" />
-      <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-rose-500/5 rounded-full blur-[120px] pointer-events-none -z-10" />
+      <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-indigo-600/5 rounded-full blur-[120px] pointer-events-none -z-10" />
+      <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-teal-400/5 rounded-full blur-[120px] pointer-events-none -z-10" />
 
       {/* Header */}
       <div className="mb-12">
@@ -449,7 +449,7 @@ const TechStack = () => {
           initial={{ opacity: 0, x: -20 }}
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
-          className="bg-gradient-to-r from-blue-400 to-rose-400 bg-clip-text text-transparent font-bold tracking-[0.4em] uppercase text-[10px] block mb-4"
+          className="bg-gradient-to-r from-indigo-400 to-teal-400 bg-clip-text text-transparent font-bold tracking-[0.4em] uppercase text-[10px] block mb-4"
         >
           Technical Expertise
         </motion.span>
@@ -461,7 +461,7 @@ const TechStack = () => {
           className="text-4xl md:text-5xl lg:text-6xl font-bold text-on-background leading-tight"
         >
           Modern{' '}
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 via-purple-400 to-rose-400">
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-indigo-300 to-teal-400">
             Tech Stack
           </span>
         </motion.h2>
@@ -482,8 +482,8 @@ const TechStack = () => {
             className={`px-5 py-2 rounded-full text-[13px] font-medium border transition-all duration-200 cursor-pointer
               ${
                 activeTab === tab
-                  ? 'bg-gradient-to-r from-blue-500 to-rose-500 border-transparent text-white shadow-lg shadow-blue-500/20'
-                  : 'bg-surface-container-high/60 border-outline-variant/10 text-on-surface-variant/70 hover:border-blue-400/30 hover:text-on-background'
+                  ? 'bg-gradient-to-r from-indigo-600 to-teal-500 border-transparent text-white shadow-lg shadow-indigo-500/20'
+                  : 'bg-surface-container-high/60 border-outline-variant/10 text-on-surface-variant/70 hover:border-indigo-400/30 hover:text-on-background'
               }`}
           >
             {tab}
@@ -508,7 +508,7 @@ const TechStack = () => {
               className="group relative bg-surface-container-high/30 border border-outline-variant/10 rounded-2xl p-5 flex flex-col gap-4 hover:border-outline-variant/20 hover:bg-surface-container-high/60 transition-all duration-300 cursor-default overflow-hidden"
             >
               {/* Hover tint */}
-              <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-gradient-to-br from-blue-600/5 to-transparent rounded-2xl pointer-events-none" />
+              <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-gradient-to-br from-indigo-600/5 to-teal-400/5 rounded-2xl pointer-events-none" />
 
               {/* Top row — logo + badge */}
               <div className="flex items-start justify-between gap-2 relative z-10">

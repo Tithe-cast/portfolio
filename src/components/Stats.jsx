@@ -104,17 +104,17 @@ const Counter = ({ value, duration = 2 }) => {
 
 const Stats = () => {
   const stats = [
-    { label: "Completed Projects", value: "10", suffix: "+", icon: "task_alt", color: "text-blue-400" },
-    { label: "Satisfied Clients", value: "15", suffix: "+", icon: "groups", color: "text-rose-400" },
-    { label: "Lines of Code", value: "50", suffix: "k+", icon: "data_object", color: "text-blue-400" },
-    { label: "Cups of Coffee", value: "100", suffix: "+", icon: "coffee", color: "text-rose-400" },
+    { label: "Completed Projects", value: "10", suffix: "+", icon: "task_alt", color: "text-indigo-400" },
+    { label: "Satisfied Clients", value: "15", suffix: "+", icon: "groups", color: "text-teal-400" },
+    { label: "Lines of Code", value: "50", suffix: "k+", icon: "data_object", color: "text-indigo-400" },
+    { label: "Cups of Coffee", value: "100", suffix: "+", icon: "coffee", color: "text-teal-400" },
   ];
 
   return (
     <section className="max-w-[1200px] mx-auto px-6 py-[80px] relative overflow-hidden">
       {/* Background Subtle Glows */}
-      <div className="absolute top-1/2 left-1/4 w-64 h-64 bg-blue-600/5 blur-[100px] -z-10" />
-      <div className="absolute top-1/2 right-1/4 w-64 h-64 bg-rose-500/5 blur-[100px] -z-10" />
+      <div className="absolute top-1/2 left-1/4 w-64 h-64 bg-indigo-600/5 blur-[100px] -z-10" />
+      <div className="absolute top-1/2 right-1/4 w-64 h-64 bg-teal-400/5 blur-[100px] -z-10" />
 
       <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
         {stats.map((stat, i) => (
@@ -127,9 +127,9 @@ const Stats = () => {
             className="text-center group relative"
           >
             {/* Icon Container with Cinematic Theme */}
-            <div className={`w-14 h-14 rounded-2xl bg-surface-container-low flex items-center justify-center mx-auto mb-6 border border-white/5 shadow-xl group-hover:scale-110 group-hover:border-blue-500/30 transition-all duration-500 backdrop-blur-sm relative`}>
+            <div className={`w-14 h-14 rounded-2xl bg-surface-container-low flex items-center justify-center mx-auto mb-6 border border-white/5 shadow-xl group-hover:scale-110 group-hover:border-indigo-500/30 transition-all duration-500 backdrop-blur-sm relative`}>
                {/* Hover Pulse Effect */}
-               <div className={`absolute inset-0 rounded-2xl opacity-0 group-hover:opacity-10 transition-opacity duration-500 ${i % 2 === 0 ? 'bg-blue-400' : 'bg-rose-400'}`} />
+               <div className={`absolute inset-0 rounded-2xl opacity-0 group-hover:opacity-10 transition-opacity duration-500 ${i % 2 === 0 ? 'bg-indigo-400' : 'bg-teal-400'}`} />
               <span className={`material-symbols-outlined text-3xl transition-colors duration-500 ${stat.color}`}>
                 {stat.icon}
               </span>
@@ -138,7 +138,7 @@ const Stats = () => {
             {/* Counter and Suffix */}
             <div className="text-4xl md:text-5xl font-black text-on-background mb-2 font-heading tracking-tight">
               <Counter value={stat.value} />
-              <span className={`bg-gradient-to-r ${i % 2 === 0 ? 'from-blue-400 to-blue-600' : 'from-rose-400 to-rose-600'} bg-clip-text text-transparent`}>
+              <span className={`bg-gradient-to-r ${i % 2 === 0 ? 'from-indigo-400 to-indigo-600' : 'from-teal-300 to-teal-500'} bg-clip-text text-transparent`}>
                 {stat.suffix}
               </span>
             </div>
