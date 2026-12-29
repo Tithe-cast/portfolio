@@ -42,7 +42,7 @@ export default function VideoResume() {
             </video>
           </div>
           <figcaption className="mt-3 text-center text-xs text-on-surface-variant">
-            Slide presentation with AI-generated narration
+            
           </figcaption>
         </figure>
       </div>
