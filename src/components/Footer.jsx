@@ -85,6 +85,11 @@ export default function Footer() {
                   Projects
                 </Link>
               </li>
+                            <li>
+                <Link href="/blog" className="hover:text-indigo-400 transition-colors">
+                  Blog
+                </Link>
+              </li>
             </ul>
           </div>
 
