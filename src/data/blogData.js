@@ -1,5 +1,16 @@
 // DRAFTS: edit these in your own words before publishing.
 export const blogPosts = [
+    {
+    slug: 'racd-how-many-approvals',
+    title: 'Should every order need the same approval?',
+    summary: 'How my capstone, BlockExDSE, introduces Risk-Adaptive Consensus Depth (RACD).',
+    body: [
+      'My capstone, BlockExDSE, is a permissioned blockchain settlement prototype for a simulated Dhaka Stock Exchange. It raises a simple question: should a routine order and a risky order need the same level of approval?',
+      'A fixed rule creates a trade-off. Requiring every validator for every order is strict, but one unavailable validator can stop settlement. Requiring fewer keeps orders moving, but gives risky ones less protection.',
+      'Risk-Adaptive Consensus Depth (RACD) changes the requirement order by order. Four edge validators check each order, and a smart contract scores its risk. A routine order needs 3 of 4 validator signatures, while a risky order needs all 4.',
+      'If a risky order is one signature short, it is held for human review instead of being settled or rejected automatically. The idea is to spend the strictest checks where they matter most.',
+    ],
+  },
   {
     slug: 'back-to-where-you-were',
     title: 'Sending people back to where they were going',
