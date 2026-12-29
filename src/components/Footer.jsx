@@ -106,8 +106,8 @@ export default function Footer() {
                   target="_blank"
                   className="w-10 h-10 rounded-xl glass-card flex items-center justify-center border border-white/5 hover:border-teal-400/50 transition-all overflow-hidden bg-white/5 hover:bg-gradient-to-br hover:from-indigo-600/10 hover:to-teal-400/10"
                 >
-                  <img
-                    src={social.icon}
+                  <img 
+                  src={social.icon}
                     className="w-5 h-5 opacity-70 group-hover:opacity-100 transition-opacity"
                     alt={social.name}
                   />

@@ -12,6 +12,7 @@ import Services from "@/components/Services";
 import BackendArchitecture from "@/components/BackendArchitecture";
 import WorkingProcess from "@/components/WorkingProcess";
 import Stats from "@/components/Stats";
+import VideoResume from "@/components/VideoResume";
 
 export default function Home() {
   return (
@@ -21,6 +22,7 @@ export default function Home() {
         <Hero />
         <Stats />
         <About />
+        <VideoResume />
         <Services />
         <BackendArchitecture />
         <WorkingProcess />
