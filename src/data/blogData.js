@@ -27,7 +27,7 @@ export const blogPosts = [
     body: [
       'A contact form looks simple: a name, an email, a message and a button. But a portfolio still needs a way to turn that click into an email.',
       'This site sends the form to its own Next.js API route. The route then passes the message to Web3Forms, which handles email delivery. The access key is read from an environment variable on the server, so it does not need to be written into the page.',
-      'The route also has a test mode for working without a key. It is handy during development, but on a live site it can report success without sending anything. That is a good reminder that a success message should mean the job was really done.',
+      'The route also has a test mode for working without a key. It is handy during development, but on a live site it can report success without sending anything. That is a good reminder that a success message should mean the job was really done.A test mode lets the form work during development without a key. On the live site, a missing key returns an error, because a success message should mean the job was really done.',
     ],
   },
 ];
