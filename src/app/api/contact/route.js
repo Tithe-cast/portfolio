@@ -7,7 +7,9 @@ export async function POST(request) {
 
     // Web3Forms Integration for actual email delivery
     const accessKey = process.env.WEB3FORMS_ACCESS_KEY || "YOUR_WEB3FORMS_ACCESS_KEY_HERE";
-    
+    if (process.env.NODE_ENV === "production" && !process.env.WEB3FORMS_ACCESS_KEY) {
+      return NextResponse.json({ message: "Contact form is unavailable" }, { status: 503 });
+    }
     if (accessKey === "YOUR_WEB3FORMS_ACCESS_KEY_HERE") {
       console.warn("⚠️ Web3Forms Access Key is missing! Contact form is in test mode.");
       // Simulate success for local testing if no key is provided
