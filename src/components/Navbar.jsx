@@ -18,7 +18,7 @@ const Navbar = () => {
     setMounted(true);
     const handleScroll = () => {
       setScrolled(window.scrollY > 20);
-      const sections = ['home', 'about', 'skills', 'projects', 'contact'];
+      const sections = ['home', 'about', 'skills', 'projects', 'blog', 'contact'];
       const scrollPosition = window.scrollY + 100;
       for (const section of sections) {
         if (section === 'home') {
@@ -44,18 +44,19 @@ const Navbar = () => {
     { name: 'About', href: '/#about', id: 'about' },
     { name: 'Skills', href: '/#skills', id: 'skills' },
     { name: 'Projects', href: '/#projects', id: 'projects' },
+    { name: 'Blog', href: '/blog', id: 'blog' },
     { name: 'Contact', href: '/#contact', id: 'contact' },
   ];
 
   // Mobile and Desktop Scroll Logic
   const handleLinkClick = (e, href, id) => {
-    e.preventDefault();
     setIsMenuOpen(false); // Menu bondho hobe agey
 
     const targetId = id || href.replace('/#', '').replace('#', '');
     const el = document.getElementById(targetId);
 
     if (el) {
+      e.preventDefault(); // otherwise let Next.js open the page
       const offset = 80; // Navbar height adjustment
       const bodyRect = document.body.getBoundingClientRect().top;
       const elementRect = el.getBoundingClientRect().top;

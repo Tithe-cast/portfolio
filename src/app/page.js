@@ -5,6 +5,7 @@ import TechStack from "@/components/TechStack";
 import Skills from "@/components/Skills";
 import Projects from "@/components/Projects";
 import Timeline from "@/components/Timeline";
+import BlogList from "@/components/BlogList";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import Services from "@/components/Services";
@@ -27,6 +28,7 @@ export default function Home() {
         <Skills />
         <Projects />
         <Timeline />
+        <BlogList />
         <Contact />    
       </div>
       <Footer />
